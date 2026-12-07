@@ -1,4 +1,4 @@
-# ReservISSAM — Atelier Scrum (GLO932)
+# ReservISSAM — Atelier Scrum (GLO932) S1
 
 Prototype et simulation de sprint autour du cas **ReservISSAM** (réservation de salles et d'équipements sans conflit d'horaire, objectif > 80 % d'utilisation des salles d'ici la fin du semestre).
 
